@@ -2,6 +2,14 @@
 //@import "bootstrap/scss/bootstrap";
 // Configuration
 @import "bootstrap/scss/functions";
+
+$primary: #cb9b3f;
+$secondary: #eecc8a;
+$body-bg: #fcfbf9;
+$body-color: #080705;
+$font-family-base: "Nunito";
+$headings-font-family: "Source Serif 4";
+$headings-font-weight: 600;
 @import "bootstrap/scss/variables";
 @import "bootstrap/scss/variables-dark";
 @import "bootstrap/scss/maps";
